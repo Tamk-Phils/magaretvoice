@@ -1,6 +1,6 @@
 'use client';
 /*
- * Edwin - Neural Intelligence Layer
+ * Magaret - Neural Intelligence Layer
  * A high-performance, premium local AI experience.
  */
 
@@ -242,19 +242,19 @@ export default function ChatPage() {
   };
 
   return (
-    <div className="edwin-root">
+    <div className="magaret-root">
       <div className="light-orb" />
       <div className="light-orb orb-2" />
 
       {/* ── HEADER ── */}
-      <header className="edwin-header">
-        <div className="edwin-logo">
-          <div className="edwin-logo-icon">
+      <header className="magaret-header">
+        <div className="magaret-logo">
+          <div className="magaret-logo-icon">
             <Cpu size={22} color="white" />
           </div>
           <div>
-            <div className="edwin-logo-text">Edwin</div>
-            <div className="edwin-logo-sub">Neural Intelligence Layer</div>
+            <div className="magaret-logo-text">Magaret</div>
+            <div className="magaret-logo-sub">Neural Intelligence Layer</div>
           </div>
         </div>
 
@@ -285,7 +285,7 @@ export default function ChatPage() {
       </header>
 
       {/* ── MESSAGES ── */}
-      <div className="edwin-messages">
+      <div className="magaret-messages">
         {messages.length === 0 && (
           <div className="empty-state">
             <div className="neural-core">
@@ -295,7 +295,7 @@ export default function ChatPage() {
             </div>
             <h1 className="empty-title">Initiate Protocol</h1>
             <p className="empty-sub">
-              Edwin is ready. Fully local, exceptionally private, and optimized for high-velocity intelligence.
+              Magaret is ready. Fully local, exceptionally private, and optimized for high-velocity intelligence.
             </p>
             <div className="suggestion-grid">
               {SUGGESTIONS.map((s) => (
@@ -344,11 +344,11 @@ export default function ChatPage() {
       </div>
 
       {/* ── INPUT ── */}
-      <div className="edwin-input-area">
+      <div className="magaret-input-area">
         <form onSubmit={handleSubmit} className="input-container">
           <textarea
             ref={textareaRef}
-            className="edwin-textarea"
+            className="magaret-textarea"
             value={input}
             onChange={(e) => setInput(e.target.value)}
             onKeyDown={(e) => {
@@ -357,7 +357,7 @@ export default function ChatPage() {
                 handleSubmit();
               }
             }}
-            placeholder="Command Edwin..."
+            placeholder="Command Magaret..."
             rows={1}
           />
 
@@ -391,7 +391,7 @@ export default function ChatPage() {
           </button>
         </form>
 
-        <p className="edwin-footer">Local Edge Node · Obsidian Core v3.0</p>
+        <p className="magaret-footer">Local Edge Node · Obsidian Core v3.0</p>
       </div>
     </div>
   );

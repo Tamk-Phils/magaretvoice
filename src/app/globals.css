@@ -94,7 +94,7 @@ body::before {
 /* =============================================
    LAYOUT
    ============================================= */
-.edwin-root {
+.magaret-root {
   height: 100vh;
   display: flex;
   flex-direction: column;
@@ -107,7 +107,7 @@ body::before {
 /* =============================================
    HEADER
    ============================================= */
-.edwin-header {
+.magaret-header {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -122,13 +122,13 @@ body::before {
   transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-.edwin-logo {
+.magaret-logo {
   display: flex;
   align-items: center;
   gap: 1rem;
 }
 
-.edwin-logo-icon {
+.magaret-logo-icon {
   width: 40px;
   height: 40px;
   border-radius: 12px;
@@ -141,7 +141,7 @@ body::before {
   box-shadow: 0 0 20px var(--primary-glow);
 }
 
-.edwin-logo-icon::after {
+.magaret-logo-icon::after {
   content: '';
   position: absolute;
   inset: 0;
@@ -155,7 +155,7 @@ body::before {
   20%, 100% { transform: translateX(200%) rotate(45deg); }
 }
 
-.edwin-logo-text {
+.magaret-logo-text {
   font-size: 1.4rem;
   font-weight: 800;
   letter-spacing: -0.04em;
@@ -165,7 +165,7 @@ body::before {
   -webkit-text-fill-color: transparent;
 }
 
-.edwin-logo-sub {
+.magaret-logo-sub {
   font-size: 0.75rem;
   color: var(--text-secondary);
   font-weight: 600;
@@ -177,7 +177,7 @@ body::before {
 /* =============================================
    MESSAGES
    ============================================= */
-.edwin-messages {
+.magaret-messages {
   flex: 1;
   overflow-y: auto;
   padding: 2rem 1.5rem;
@@ -187,7 +187,7 @@ body::before {
   scrollbar-width: none; /* Hide scrollbar for clean look */
 }
 
-.edwin-messages::-webkit-scrollbar { display: none; }
+.magaret-messages::-webkit-scrollbar { display: none; }
 
 /* Empty State */
 .empty-state {
@@ -380,7 +380,7 @@ body::before {
 /* =============================================
    INPUT AREA
    ============================================= */
-.edwin-input-area {
+.magaret-input-area {
   padding: 1.5rem 2rem 2.5rem;
   position: relative;
 }
@@ -404,7 +404,7 @@ body::before {
   box-shadow: 0 30px 60px -20px rgba(0, 0, 0, 0.8), 0 0 0 1px var(--primary-glow);
 }
 
-.edwin-textarea {
+.magaret-textarea {
   flex: 1;
   background: transparent;
   border: none;
@@ -418,7 +418,7 @@ body::before {
   padding: 8px 0;
 }
 
-.edwin-textarea::placeholder { color: var(--text-tertiary); }
+.magaret-textarea::placeholder { color: var(--text-tertiary); }
 
 .action-btn {
   width: 44px;
@@ -497,7 +497,7 @@ body::before {
   50% { transform: scaleY(1.5); opacity: 1; }
 }
 
-.edwin-footer {
+.magaret-footer {
   text-align: center;
   padding-top: 1rem;
   font-size: 0.75rem;
