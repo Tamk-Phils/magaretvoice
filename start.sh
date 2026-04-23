@@ -3,7 +3,7 @@ set -e
 
 echo ""
 echo " =========================================="
-echo "   ADE - Your Local AI Assistant"
+echo "   MAGARET - Your Local AI Assistant"
 echo " =========================================="
 echo ""
 
@@ -54,4 +54,4 @@ fi
 npm run dev
 
 # --- Cleanup on exit ---
-trap "kill $VOICE_PID 2>/dev/null || true; echo 'Ade stopped.'" EXIT
+trap "kill $VOICE_PID 2>/dev/null || true; echo 'Magaret stopped.'" EXIT
